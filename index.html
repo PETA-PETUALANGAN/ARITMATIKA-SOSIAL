@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pos 2 — Petualangan Gunung: Untung & Rugi</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<audio id="bgMusic" src="happy-kids-backgrouns-music.mp3" loop></audio>
+
+<div class="game-container">
+
+  <!-- Slide Intro -->
+  <section id="introSlide" class="screen active fade-in">
+    <h1>🏔️ Pos 2: Petualangan Gunung</h1>
+    <p>Hitung untung dan rugi dengan cerdas saat mendaki gunung!</p>
+    <button id="startBtn">🎒 Mulai Petualangan</button>
+  </section>
+
+  <!-- Slide Soal -->
+  <section id="quizSlide" class="screen hidden fade-in">
+    <div class="status-bar">
+      <p>🏅 <b id="p1Name">Pemain 1</b>: <span id="p1Score">0</span> | Nyawa: <span id="p1Life">3</span> | Hint: <span id="p1Hint">3</span></p>
+      <p>🏅 <b id="p2Name">Pemain 2</b>: <span id="p2Score">0</span> | Nyawa: <span id="p2Life">3</span> | Hint: <span id="p2Hint">3</span></p>
+      <p>Giliran: <span id="turnPlayer">Pemain 1</span></p>
+    </div>
+
+    <div class="question-box">
+      <h3 id="questionText"></h3>
+      <input type="text" id="answerInput" placeholder="Masukkan jawaban">
+      <div class="btn-row">
+        <button id="checkBtn">✅ Periksa Jawaban</button>
+        <button id="hintBtn">💡 Hint</button>
+      </div>
+      <p id="feedback"></p>
+    </div>
+
+    <button id="nextBtn" class="hidden">➡️ Soal Selanjutnya</button>
+  </section>
+
+  <!-- Slide Hasil -->
+  <section id="resultSlide" class="screen hidden fade-in">
+    <h2>🏁 Hasil Pos 2</h2>
+    <p id="resultText"></p>
+    <button id="retryBtn">🔁 Main Lagi</button>
+  </section>
+
+  <!-- Audio Efek -->
+  <audio id="correctSound" src="correct.mp3"></audio>
+  <audio id="wrongSound" src="wrong.mp3"></audio>
+  <audio id="clickSound" src="click.mp3"></audio>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
